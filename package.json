@@ -1,0 +1,11 @@
+{
+  "name": "oauth-exchange",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^2.6.7"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
